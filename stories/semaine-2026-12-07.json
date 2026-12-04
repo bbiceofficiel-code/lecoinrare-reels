@@ -1,0 +1,27 @@
+{
+ "semaine": "2026-12-07",
+ "theme": "Avant Noël : un animal n'est pas un cadeau impulsif (gecko léopard) + acheter un poisson en bonne santé. Carrousels du 24 et du 27 nov., jamais publiés (quota Metricool atteint), reprogrammés tels quels.",
+ "automatique": "Quota Metricool : 2 stories par semaine (mer. + dim.), sans autocollant. Le quiz du mercredi a sa réponse dans la story du dimanche, avec le rappel des 2 guides.",
+ "sources": [
+  "Ichthyophthirius multifiliis vulnérable aux traitements seulement au stade nageur (théronte) ; trophonte protégé sous l'épiderme, tomonte protégé dans son kyste ; cycle plus rapide au chaud : savoir/mythes-aqua.md ; Francis-Floyd & Reed, UF/IFAS FA006 « Ichthyophthirius multifiliis (White Spot) Infections in Fish »"
+ ],
+ "stories": [
+  {
+   "date": "2026-12-09T20:00:00",
+   "type": "quiz",
+   "title": "En eau douce, le parasite des *points blancs* se traite le mieux quand il est…",
+   "options": ["Sur la peau du poisson", "Dans l'eau, en train de nager", "Enkysté sur le décor ou le fond"],
+   "hint2": "La réponse dimanche en story"
+  },
+  {
+   "date": "2026-12-13T20:00:00",
+   "type": "savoir",
+   "kicker": "LA RÉPONSE DU QUIZ",
+   "title": "B : *quand il nage*",
+   "text": "Sous la peau du poisson ou dans son kyste, _Ichthyophthirius_ est protégé. Le traitement ne touche que le stade nageur : on le poursuit plusieurs jours après le dernier point blanc. Les 6 signes à repérer avant d'acheter sont dans notre carrousel de vendredi.",
+   "text_size": 38,
+   "question": "Déjà vu des points blancs dans un de vos bacs ?",
+   "options": ["Oui", "Non, jamais"]
+  }
+ ]
+}
