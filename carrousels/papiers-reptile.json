@@ -1,0 +1,83 @@
+{
+ "sources": [
+  "Arrêté du 8 octobre 2018 consolidé, modifié par l'arrêté du 5 septembre 2025 : attestation de cession (art. 10, simplifiée ou détaillée, Cerfa 16198), document d'information avec coût d'entretien moyen annuel hors frais de santé (art. 11), déclaration avant l'acquisition (art. 16), marquage et cession au fichier (art. 7) : https://www.legifrance.gouv.fr/loda/id/JORFTEXT000037491137",
+  "Annexe A (Testudo hermanni) : vente avec certificat intracommunautaire (CIC) par animal : https://www.auvergne-rhone-alpes.developpement-durable.gouv.fr/IMG/pdf/plaquette_cites_eleveurs_d_agrement.pdf",
+  "Python regius, Furcifer pardalis, Chamaeleo calyptratus : annexe B du règlement (CE) 338/97 : savoir/ecosysteme-france.md",
+  "Relu par critique-passionne le 11/12/2026 (8/10) : art. 10 I, 11, 16, 7 IV et annexe 2 vérifiés (FAOLEX fra237581, AIDA arrêté du 5/09/2025, note FFA) ; CIC aussi pour le don (DAAF Réunion)",
+  "Photo de couverture : sipa, Pixabay (recherche Python regius, candidat pixabay 1)"
+ ],
+ "caption": "Vous achetez un reptile en bourse ou chez un éleveur ? Avant de payer, réclamez les papiers 📄\n\n1. L'attestation de cession, à chaque cession, signée en deux exemplaires. Pour une espèce comme le gecko léopard, une facture qui reprend les mentions obligatoires peut suffire. Pour une espèce CITES (python royal, caméléon panthère, annexe B) ou protégée, il faut l'attestation détaillée (modèle Cerfa 16198).\n2. Le document d'information, remis à toute vente : besoins, longévité, et depuis 2025 le coût d'entretien moyen annuel.\n3. Tortue d'Hermann (annexe A) : un certificat intracommunautaire (CIC) propre à chaque tortue, même pour un don. Sans CIC, on n'achète pas.\n4. Pour les espèces soumises à déclaration (une Testudo dès la première), la déclaration se fait AVANT l'achat.\n5. Animal pucé : le vendeur vous remet l'original de la déclaration de marquage et déclare la cession au fichier I-FAP.\n\nD'après l'arrêté du 8 octobre 2018 consolidé (modifié en 2025). En cas de doute, votre DDPP (ou la DREAL pour la CITES) fait foi.\n\nLe vendeur refuse de vous donner un papier ? Ce n'est pas le bon vendeur.\n\nQuel papier vous a déjà manqué ? Un mot en commentaire 👇\n\nEnregistrez la liste de la dernière image 📌 avant votre prochain achat.\n\n#terrariophilie #reptiles #pythonroyal #nac #lecoinrare",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "PROTÉGER L'ACHETEUR",
+   "title": "Acheter un reptile : *les papiers à réclamer*",
+   "subtitle": "Avant de payer, pas après.",
+   "media_query": "Python regius",
+   "media_source": "pixabay",
+   "media_index": 1
+  },
+  {
+   "type": "point",
+   "n": 1,
+   "tag": "1. À CHAQUE VENTE",
+   "title": "L'attestation *de cession*",
+   "text": "Signée en deux exemplaires, à chaque cession. Pour une espèce comme le gecko léopard, une facture peut suffire. Pour une espèce CITES, protégée ou à déclarer dès le premier animal, il faut l'attestation détaillée."
+  },
+  {
+   "type": "point",
+   "n": 2,
+   "tag": "2. À CHAQUE VENTE",
+   "title": "Le document *d'information*",
+   "text": "Besoins de l'espèce, longévité et, depuis 2025, le coût d'entretien moyen annuel (hors frais de santé). Lisez-le avant de dire oui."
+  },
+  {
+   "type": "point",
+   "n": 3,
+   "tag": "3. ANNEXE B",
+   "title": "Python royal : *une facture ne suffit pas*",
+   "text": "_Python regius_ est à l'annexe B, comme le caméléon panthère ou le caméléon casqué. Il faut l'attestation de cession détaillée, et gardez la preuve de son origine licite."
+  },
+  {
+   "type": "point",
+   "n": 4,
+   "tag": "4. ANNEXE A",
+   "warn": true,
+   "title": "Tortue d'Hermann : *pas de CIC, pas d'achat*",
+   "text": "Pour céder une _Testudo hermanni_, même en don, il faut un certificat intracommunautaire (CIC) propre à chaque tortue. Une tortue proposée sans CIC, on ne l'achète pas."
+  },
+  {
+   "type": "point",
+   "n": 5,
+   "tag": "5. LE BON MOMENT",
+   "warn": true,
+   "title": "La déclaration se fait *avant* l'achat",
+   "text": "Pour les espèces qui l'exigent (une tortue _Testudo_ dès la première), la déclaration de détention se fait auprès du préfet (téléservice) avant l'acquisition. Le jour de la bourse, c'est trop tard."
+  },
+  {
+   "type": "point",
+   "n": 6,
+   "tag": "6. ANIMAL PUCÉ",
+   "title": "*L'original* du marquage",
+   "text": "Le vendeur vous remet l'original de la déclaration de marquage, garde une copie et adresse l'attestation de cession au fichier I-FAP dans les 8 jours."
+  },
+  {
+   "type": "checklist",
+   "kicker": "AVANT DE PAYER",
+   "title": "Les papiers *à demander*",
+   "items": [
+    "L'attestation de cession (détaillée si CITES)",
+    "Le document d'information",
+    "Le CIC, pour une tortue de l'annexe A",
+    "L'original du marquage, si l'animal est pucé",
+    "Votre déclaration, faite avant si l'espèce l'exige"
+   ]
+  },
+  {
+   "type": "end",
+   "title": "Le vendeur refuse ? *On passe son tour*",
+   "text": "Quel papier vous a déjà manqué ? Un mot en commentaire. D'après l'arrêté du 8 octobre 2018 consolidé ; en cas de doute, votre DDPP (ou la DREAL pour la CITES) fait foi.",
+   "cta": "Suivez @lecoinrare"
+  }
+ ]
+}

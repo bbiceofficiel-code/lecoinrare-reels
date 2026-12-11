@@ -1,0 +1,27 @@
+{
+ "semaine": "2026-12-14",
+ "theme": "Avant les fêtes : partir sans mettre son bac et son terrarium en danger (mar. 15) ; les papiers à réclamer quand on achète un reptile (ven. 18).",
+ "automatique": "Quota Metricool : 2 stories par semaine (mer. + dim.), sans autocollant. Le quiz du mercredi a sa réponse dans la story du dimanche, avec le rappel des 2 guides.",
+ "sources": [
+  "Testudo hermanni, annexe A du règlement (CE) 338/97 : vente avec certificat intracommunautaire (CIC) propre à chaque animal : https://www.auvergne-rhone-alpes.developpement-durable.gouv.fr/IMG/pdf/plaquette_cites_eleveurs_d_agrement.pdf ; savoir/ecosysteme-france.md"
+ ],
+ "stories": [
+  {
+   "date": "2026-12-16T20:00:00",
+   "type": "quiz",
+   "title": "Pour vendre une *tortue d'Hermann*, le vendeur doit vous remettre…",
+   "options": ["Une simple facture", "Un certificat propre à chaque tortue", "Rien, c'est une espèce d'Europe"],
+   "hint2": "La réponse dimanche en story"
+  },
+  {
+   "date": "2026-12-20T18:00:00",
+   "type": "savoir",
+   "kicker": "LA RÉPONSE DU QUIZ",
+   "title": "B : *le CIC*",
+   "text": "_Testudo hermanni_ est à l'annexe A : sa vente exige un certificat intracommunautaire (CIC) propre à chaque tortue pucée, dont le vendeur vous remet l'original. Tous les papiers à réclamer : notre carrousel de vendredi.",
+   "text_size": 36,
+   "question": "Vos animaux, à Noël ?",
+   "options": ["Quelqu'un passe les voir", "Je reste à la maison", "Distributeur auto + thermostat"]
+  }
+ ]
+}

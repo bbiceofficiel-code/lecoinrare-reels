@@ -1,0 +1,85 @@
+{
+ "sources": [
+  "Poisson adulte en bonne santé : quelques jours à une semaine sans manger ; jeunes et petits volumes plus fragiles : savoir/aqua-complements.md ; Aquarium Co-Op https://www.aquariumcoop.com/blogs/aquarium/vacation-care ; Chewy https://www.chewy.com/education/fish/health-and-wellness/how-long-can-fish-go-without-food",
+  "Blocs vacances : eau dégradée rapportée par des aquariophiles (témoignages) ; distributeur testé avant le départ ou doses préparées : savoir/aqua-complements.md ; Petco https://www.petco.com/pet-education/fish/food-nutrition/feeding-fish-on-vacation",
+  "Grillons laissés dans le terrarium qui mordent un reptile endormi ou en mue : GeckosUnlimited https://www.geckosunlimited.com/community/threads/86444",
+  "Jeûnes de l'adulte : savoir/reptiles.md ; espèces qui ne boivent pas à la gamelle (caméléons, dendrobates) : brumisation",
+  "Relu par critique-passionne le 11/12/2026 (6,5/10) : coupure de courant, minuteries, thermostat, brumisation, vétérinaire de garde ajoutés ; « ne rien donner suffit souvent » pour des adultes",
+  "Photo de couverture : Aleš Tošovský, domaine public, Wikimedia Commons (recherche planted freshwater aquarium, candidat wikimedia 1)"
+ ],
+ "caption": "Vous partez pour les fêtes ? Votre bac et votre terrarium, eux, restent à la maison 🎄\n\nAquarium\n1. Un poisson adulte en bonne santé supporte généralement quelques jours à une semaine sans manger. Les jeunes, les petites espèces et les petits volumes sont plus fragiles.\n2. Les blocs « vacances » : des aquariophiles rapportent de l'eau dégradée. Pour des adultes et une semaine, ne rien donner suffit souvent. Sinon, un distributeur automatique testé avant le départ.\n3. Quelqu'un passe ? Des doses préparées d'avance, une par passage : on nourrit trop vite quand on veut bien faire.\n\nTerrarium\n4. Un reptile adulte en bonne santé supporte quelques jours sans repas ; un jeune mange plus souvent, prévoyez quelqu'un. L'eau ne doit jamais manquer, et les espèces qui ne boivent pas à la gamelle (caméléons, dendrobates) ont besoin d'une brumisation automatique testée avant. Pas de grillons laissés dans le terrarium.\n5. Chauffage de la maison en hors-gel ? Testez avant de partir si le chauffage du terrarium et du bac tient dans une pièce froide, toujours sur thermostat. Éclairage et UVB sur minuterie.\n\nLe vrai danger de décembre : une coupure de courant ou un disjoncteur qui saute. Un thermomètre ou une prise connectée qui alerte, ou quelqu'un qui vérifie que tout tourne.\n\nEt avant de partir : rien de neuf. Pas de nouvel animal, pas de traitement, pas de gros changement d'eau la veille.\n\nL'avant-dernière image, c'est la fiche à laisser à la personne qui passe : enregistrez-la 📌\n\nDistributeur, voisin ou rien du tout : vous faites comment ? Un mot en commentaire 👇\n\n#aquariophilie #terrariophilie #aquarium #reptiles #vacances",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "VACANCES DE NOËL",
+   "title": "Partir pour les fêtes : *votre bac et votre terrarium sans vous*",
+   "subtitle": "Quelques jours de jeûne, un adulte s'en remet. Une panne de chauffage, non.",
+   "media_query": "planted freshwater aquarium",
+   "media_source": "wikimedia",
+   "media_index": 1
+  },
+  {
+   "type": "point",
+   "n": 1,
+   "tag": "1. LES POISSONS",
+   "title": "Un adulte tient *quelques jours à une semaine*",
+   "text": "Un poisson adulte en bonne santé supporte généralement quelques jours à une semaine sans manger. Les jeunes, les petites espèces et les petits volumes sont plus fragiles."
+  },
+  {
+   "type": "point",
+   "n": 2,
+   "tag": "2. LE BLOC VACANCES",
+   "warn": true,
+   "title": "Le bloc vacances ? *Méfiance*",
+   "text": "Beaucoup d'aquariophiles rapportent une eau dégradée avec ces blocs. Pour des adultes et une semaine, ne rien donner suffit souvent. Sinon, un distributeur testé une semaine avant, à l'abri de l'humidité."
+  },
+  {
+   "type": "point",
+   "n": 3,
+   "tag": "3. LA PERSONNE QUI PASSE",
+   "title": "Des doses *préparées d'avance*",
+   "text": "Une dose par passage, dans un pilulier, et rien d'autre. Quand on veut bien faire, on nourrit trop, et l'excès pollue l'eau."
+  },
+  {
+   "type": "point",
+   "n": 4,
+   "tag": "4. LES REPTILES",
+   "title": "L'adulte peut jeûner, *pas manquer d'eau*",
+   "text": "Eau propre toujours, et brumisation automatique testée pour caméléons ou dendrobates, qui ne boivent pas à la gamelle. Pas de grillons laissés dans le terrarium : ils mordent un animal qui dort."
+  },
+  {
+   "type": "point",
+   "n": 5,
+   "tag": "5. LE HORS-GEL",
+   "warn": true,
+   "title": "La maison en *hors-gel* ?",
+   "text": "Dans une pièce froide, le chauffage du terrarium ou du bac doit compenser bien plus. Testez-le plusieurs jours, toujours sur thermostat, thermomètre mini-maxi à l'appui. Éclairage et UVB sur minuterie."
+  },
+  {
+   "type": "point",
+   "n": 6,
+   "tag": "6. LA PANNE",
+   "warn": true,
+   "title": "Le vrai danger : *la coupure*",
+   "text": "Tempête, disjoncteur qui saute, guirlandes sur la même multiprise. Un thermomètre ou une prise connectée qui alerte, ou quelqu'un qui vérifie que tout tourne."
+  },
+  {
+   "type": "checklist",
+   "kicker": "À LAISSER SUR LE BAC",
+   "title": "La fiche pour *la personne qui passe*",
+   "items": [
+    "Une dose par passage, déjà prête, rien d'autre",
+    "Les températures normales, en chiffres",
+    "Chauffage, pompe, lumière : ça tourne ? (et le disjoncteur)",
+    "Le vétérinaire NAC de garde pendant les fêtes",
+    "Votre numéro, et celui d'un ami du hobby"
+   ]
+  },
+  {
+   "type": "end",
+   "title": "Distributeur, voisin ou *rien du tout* ?",
+   "text": "Vous faites comment pendant les fêtes ? Un mot en commentaire. Et enregistrez la fiche pour la personne qui passe.",
+   "cta": "Suivez @lecoinrare"
+  }
+ ]
+}
