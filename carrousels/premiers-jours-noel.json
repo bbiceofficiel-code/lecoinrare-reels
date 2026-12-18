@@ -1,0 +1,82 @@
+{
+ "sources": [
+  "Cycle de l'azote : pas de poissons le jour de la mise en eau ; si des poissons sont déjà là, tests ammoniaque et nitrites et petits changements d'eau : savoir/aqua-complements.md ; carrousel cycler-aquarium",
+  "Point chaud mesuré en surface (thermomètre infrarouge), thermostat, gradient : savoir/reptiles.md",
+  "Laisser un nouveau reptile s'installer sans manipulation, refus de manger fréquent les premiers jours : Petco, nouveau gecko qui ne mange pas https://www.petco.com/pet-education/reptile/vet-qa/new-leopard-gecko-not-eating-scared",
+  "Attestation de cession et document d'information (arrêté du 8 octobre 2018 consolidé, art. 10 et 11 ; cession à titre gratuit ou onéreux, Cerfa 16198) : carrousel papiers-reptile ; https://www.service-public.gouv.fr/particuliers/vosdroits/F31855",
+  "Relu par critique-passionne le 18/12/2026 (6,5/10) : un don est une cession (attestation au nom de celui qui reçoit), cycle de 3 à 6 semaines, pesée, quarantaine 30 à 90 jours pour un reptile, voile de couverture allégé",
+  "Quarantaine des nouveaux arrivants : savoir/aqua-complements.md, savoir/reptiles.md",
+  "Photo de couverture : Celestes, domaine public, Wikimedia Commons (recherche Eublepharis macularius, candidat wikimedia 1), réduite et posée en bas sur un fond flouté de la même photo (media/gecko-premiers-jours.jpg, hors dépôt)"
+ ],
+ "caption": "Un aquarium ou un reptile est arrivé sous le sapin ? Il est là : maintenant, on fait les choses bien 🎁\n\n1. Aquarium tout neuf : pas de poissons avant la fin du cycle (souvent 3 à 6 semaines). Le bac doit d'abord installer ses bactéries. Des poissons sont déjà dedans ? Tests ammoniaque et nitrites chaque jour, petits changements d'eau, peu de nourriture.\n2. Reptile : on mesure avant tout. Point chaud en surface au thermomètre infrarouge, côté frais, et un thermostat sur chaque chauffage.\n3. On ne le manipule pas les premiers jours : il s'installe.\n4. Un reptile qui refuse ses premiers repas, c'est fréquent. On propose sans insister, on ne force pas.\n5. Les papiers : on garde ceux du vendeur (attestation de cession, document d'information), et celui qui l'a offert vous signe une attestation de cession à votre nom, car un don est aussi une cession. En cas de doute, votre DDPP fait foi.\n6. Un vétérinaire NAC repéré avant d'en avoir besoin, et une quarantaine de plusieurs semaines si d'autres animaux vivent déjà à la maison.\n\nL'avant-dernière image, c'est la grille des 7 premiers jours : enregistrez-la 📌 et envoyez-la à celui ou celle qui vient de le recevoir.\n\nUn animal est arrivé chez vous à Noël ? Lequel ? Un mot en commentaire 👇\n\n#aquariophilie #terrariophilie #aquarium #reptiles #nac",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "IL EST ARRIVÉ À NOËL",
+   "title": "Un animal sous le sapin : *les 7 premiers jours*",
+   "subtitle": "Aquarium ou reptile : il est là, on fait les choses bien.",
+   "media": "media/gecko-premiers-jours.jpg"
+  },
+  {
+   "type": "point",
+   "n": 1,
+   "tag": "1. AQUARIUM NEUF",
+   "warn": true,
+   "title": "Pas de poissons *avant la fin du cycle*",
+   "text": "Un bac neuf doit d'abord installer ses bactéries : souvent 3 à 6 semaines, tests à l'appui. Des poissons sont déjà dedans ? Tests ammoniaque et nitrites chaque jour, petits changements d'eau, peu de nourriture."
+  },
+  {
+   "type": "point",
+   "n": 2,
+   "tag": "2. TERRARIUM",
+   "title": "On mesure *avant tout*",
+   "text": "Point chaud mesuré en surface au thermomètre infrarouge, côté frais aussi. Chaque chauffage sur thermostat. Les réglages de la notice ne remplacent pas un thermomètre."
+  },
+  {
+   "type": "point",
+   "n": 3,
+   "tag": "3. LES MAINS",
+   "title": "Les premiers jours, *on ne touche pas*",
+   "text": "Nouveaux lieux, nouvelles odeurs : un reptile a besoin de temps pour s'installer. On l'observe, on vérifie qu'il trouve ses cachettes, on le manipule plus tard."
+  },
+  {
+   "type": "point",
+   "n": 4,
+   "tag": "4. LES REPAS",
+   "title": "Il refuse de manger\u00a0? *C'est fréquent*",
+   "text": "Après un changement de maison, beaucoup de reptiles boudent leurs premiers repas. On propose sans insister. Pesez-le en grammes chaque semaine. S'il perd du poids ou que le refus dépasse deux semaines, on consulte."
+  },
+  {
+   "type": "point",
+   "n": 5,
+   "tag": "5. LES PAPIERS",
+   "title": "Les papiers, *à votre nom*",
+   "text": "Gardez les papiers du vendeur, ils prouvent l'origine. Un cadeau est une cession, même gratuite : celui qui l'a offert vous signe une attestation de cession à votre nom."
+  },
+  {
+   "type": "point",
+   "n": 6,
+   "tag": "6. LA SANTÉ",
+   "title": "Un véto NAC *repéré d'avance*",
+   "text": "Notez un vétérinaire NAC avant d'en avoir besoin. D'autres animaux à la maison ? Le nouveau venu reste à part plusieurs semaines (souvent 30 à 90 jours pour un reptile) : bac ou terrarium séparé, mains lavées entre les deux."
+  },
+  {
+   "type": "checklist",
+   "kicker": "À ENREGISTRER",
+   "title": "La grille *des 7 premiers jours*",
+   "items": [
+    "Jour 1 : températures mesurées, thermostats branchés",
+    "Chaque jour : tests de l'eau si le bac est neuf",
+    "Pas de manipulation, on observe",
+    "Repas proposés sans forcer, notés",
+    "Attestation à votre nom signée, véto NAC noté"
+   ]
+  },
+  {
+   "type": "end",
+   "title": "Il est arrivé *chez vous* ?",
+   "text": "Poisson, gecko, serpent : un mot en commentaire. Et envoyez la grille à celui ou celle qui vient de le recevoir.",
+   "cta": "Suivez @lecoinrare"
+  }
+ ]
+}

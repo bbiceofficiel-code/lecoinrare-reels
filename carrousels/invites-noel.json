@@ -1,0 +1,86 @@
+{
+ "sources": [
+  "Excès de nourriture qui pollue l'eau (ammoniaque, nitrites) : savoir/aqua-complements.md",
+  "Autotomie caudale du gecko léopard quand on l'attrape par la queue : Reptile Direct https://reptiledirect.com/why-leopard-geckos-have-fat-tails/ ; PetMD https://petmd.com/reptile/care/evr_rp_lizard-tail-loss (queue = réserve de graisse, repousse sans vertèbres)",
+  "Salmonelles portées par les reptiles en bonne santé, eau et matériel contaminés, les moins de 5 ans ne doivent pas les toucher : CDC, Reptiles and Amphibians https://www.cdc.gov/healthy-pets/about/reptiles-and-amphibians.html ; ANSES",
+  "Pompe à air qui envoie l'air de la pièce dans l'eau (aérosols, insecticides, fumée) : savoir/aqua-complements.md",
+  "Tortue terrestre herbivore : pas de pain ni de restes de repas ; hibernation en décembre : savoir/reptiles.md",
+  "Relu par critique-passionne le 18/12/2026 (6/10) : réserve de graisse du gecko, moins de 5 ans sans contact (CDC), « on vaporise ailleurs », tortue qui hiberne, 6e ligne à la fiche"
+ ],
+ "caption": "Noël à la maison : vos invités adorent votre bac et votre terrarium… un peu trop 🎄\n\n1. « Il a l'air d'avoir faim » : un invité qui nourrit en plus, c'est de l'eau qui se dégrade. On ne nourrit pas à votre place.\n2. Les doigts sur la vitre : on regarde, on ne tape pas.\n3. Le terrarium qu'on ouvre « juste pour le voir » : un animal qui s'échappe, qui tombe, et un gecko léopard attrapé par la queue peut la perdre.\n4. Après avoir touché un reptile ou l'eau du bac : mains lavées (salmonelles). Les moins de 5 ans regardent sans toucher.\n5. Désodorisant, laque, insecticide ou fumée à côté du bac : la pompe à air envoie l'air de la pièce dans l'eau.\n6. Les restes du repas : ni pour les poissons, ni pour la tortue (si elle ne dort pas déjà).\n\nL'avant-dernière image, c'est la fiche à poser à côté du bac pendant le réveillon : enregistrez-la 📌 et envoyez-la à la famille qui vient.\n\nLe pire réflexe d'invité que vous ayez vu ? Un mot en commentaire 👇\n\n#aquariophilie #terrariophilie #aquarium #reptiles #noel",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "NOËL À LA MAISON",
+   "title": "Vos invités et votre bac : *6 pièges du réveillon*",
+   "subtitle": "Ils adorent vos animaux. Un peu trop.",
+   "media_query": "planted freshwater aquarium",
+   "media_source": "wikimedia",
+   "media_index": 4
+  },
+  {
+   "type": "point",
+   "n": 1,
+   "tag": "1. LE NOURRISSAGE",
+   "warn": true,
+   "title": "« Il a l'air *d'avoir faim* »",
+   "text": "Un poisson réclame toujours. Une pincée en plus par invité, et le surplus pourrit au fond du bac. Pendant les fêtes, vous seul nourrissez."
+  },
+  {
+   "type": "point",
+   "n": 2,
+   "tag": "2. LA VITRE",
+   "title": "On regarde, *on ne tape pas*",
+   "text": "Des doigts qui toquent, un visage collé au verre : les poissons fuient, le reptile se cache. Expliquez-le aux enfants avant qu'ils approchent."
+  },
+  {
+   "type": "point",
+   "n": 3,
+   "tag": "3. LE TERRARIUM",
+   "warn": true,
+   "title": "« Juste pour le\u00a0voir\u00a0» : *on n'ouvre pas*",
+   "text": "Un animal qui file sous un meuble, qui tombe des mains. Et un gecko léopard attrapé par la queue peut la perdre : elle repousse, plus courte et sans vertèbres, mais il vient de perdre sa réserve de graisse."
+  },
+  {
+   "type": "point",
+   "n": 4,
+   "tag": "4. LES MAINS",
+   "title": "Après un reptile : *mains lavées*",
+   "text": "Les reptiles portent souvent des salmonelles sans être malades, et l'eau du bac peut en contenir aussi. Mains lavées après chaque contact. Les moins de 5 ans regardent sans toucher, ni l'animal ni l'eau."
+  },
+  {
+   "type": "point",
+   "n": 5,
+   "tag": "5. L'AIR DE LA PIÈCE",
+   "warn": true,
+   "title": "Pas d'aérosol *à côté du bac*",
+   "text": "Désodorisant, laque, insecticide, fumée : la pompe à air aspire l'air de la pièce et l'envoie dans l'eau. On vaporise dans une autre pièce, porte fermée, et loin du terrarium aussi."
+  },
+  {
+   "type": "point",
+   "n": 6,
+   "tag": "6. LE REPAS",
+   "title": "Les restes : *ni bac, ni tortue*",
+   "text": "Pain, bûche, salade vinaigrée : rien du repas ne va dans l'aquarium, ni chez la tortue d'eau, ni chez la terrestre si elle n'hiberne pas. Leur menu ne change pas à Noël."
+  },
+  {
+   "type": "checklist",
+   "kicker": "À POSER À CÔTÉ DU BAC",
+   "title": "La fiche *pour les invités*",
+   "items": [
+    "On ne nourrit pas, même s'ils réclament",
+    "On regarde sans taper sur la vitre",
+    "On n'ouvre pas le terrarium",
+    "Mains lavées après un reptile ou l'eau du bac",
+    "Pas d'aérosol ni de fumée à côté",
+    "Rien du repas pour les animaux"
+   ]
+  },
+  {
+   "type": "end",
+   "title": "Le pire réflexe *d'invité* ?",
+   "text": "Racontez-le en un mot en commentaire. Et envoyez la fiche à la famille qui vient pour le réveillon.",
+   "cta": "Suivez @lecoinrare"
+  }
+ ]
+}

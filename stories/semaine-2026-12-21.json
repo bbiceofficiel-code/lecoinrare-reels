@@ -1,0 +1,26 @@
+{
+ "semaine": "2026-12-21",
+ "theme": "Semaine de Noël : les invités et le bac (mar. 22) ; un animal arrivé sous le sapin, les 7 premiers jours (ven. 25).",
+ "automatique": "Quota Metricool : 2 stories par semaine (mer. + dim.), sans autocollant. Mercredi : sondage sur l'abonné (bilan du 16/12 : seuls les sondages « vous, chez vous » récoltent des réponses). Dimanche : rappel des 2 guides + question sur ce que l'abonné a vécu pendant les fêtes.",
+ "sources": [
+  "Relu par critique-passionne le 18/12/2026 (6,5/10) : tranches du sondage pensées pour les éleveurs (racks), plus de question qui banalise l'animal offert, « À ENREGISTRER » remplacé (une story ne s'enregistre pas)"
+ ],
+ "stories": [
+  {
+   "date": "2026-12-23T20:00:00",
+   "type": "sondage",
+   "title": "Soyez honnêtes : combien de *bacs et terrariums* chez vous ?",
+   "options": ["1 ou 2", "3 à 9", "10 et plus (racks compris)"]
+  },
+  {
+   "date": "2026-12-27T18:00:00",
+   "type": "savoir",
+   "kicker": "CETTE SEMAINE",
+   "title": "Nos 2 *guides de Noël*",
+   "text": "Fiche des invités et grille des 7\u00a0premiers jours : dans nos 2 derniers posts.",
+   "text_size": 38,
+   "question": "Vos fêtes, côté bac ou terrarium ?",
+   "options": ["Zéro souci", "Une petite frayeur", "Une vraie galère"]
+  }
+ ]
+}
