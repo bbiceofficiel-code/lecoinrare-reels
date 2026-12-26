@@ -44,6 +44,7 @@ def _mots(text):
     """[(mot, style)] : style "hl" (*…*), "latin" (_…_) ou None."""
     out, etat = [], None
     text = re.sub(r"(\d) (°C|%|dB|Hz|cm|mm|kg|g|h|min)\b", "\\1\u00a0\\2", text)  # « 25 °C » ne se coupe pas
+    text = re.sub(r" ([?!:;»])", "\u00a0\\1", text)  # jamais de « ? » seul en début de ligne
     for raw in re.split(r"[ \t\n]+", text.strip()):
         ouvre = raw[:len(raw) - len(raw.lstrip("(«“"))]  # « (_Python regius_) » : le marqueur suit la parenthèse
         mot = raw[len(ouvre):]
@@ -53,7 +54,7 @@ def _mots(text):
         mot = ouvre + mot
         fin = None
         for marque_, style in (("*", "hl"), ("_", "latin")):
-            coeur = mot.rstrip(".,;:!?…»)")
+            coeur = mot.rstrip(".,;:!?…»)\u00a0")
             if coeur.endswith(marque_):
                 mot, fin = coeur[:-1] + mot[len(coeur):], style
         out.append((mot, etat))

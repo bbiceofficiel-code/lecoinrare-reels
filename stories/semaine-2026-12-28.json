@@ -1,0 +1,21 @@
+{
+ "semaine": "2026-12-28",
+ "theme": "Protéger l'acheteur : l'attestation de cession ligne par ligne (mar. 29) ; 5 espèces d'aquarium interdites (ven. 1er janv.).",
+ "automatique": "2 stories sans autocollant, deux sondages sur l'abonné lui-même (bilan du 21/12 : le quiz de savoir pointu ne récolte pas de réponses).",
+ "sources": ["Relu par critique-passionne le 26/12/2026 (6,5 et 6/10) : réponse « les deux manquaient » ajoutée, question sur le dernier animal acheté, amélioration en premier"],
+ "stories": [
+  {
+   "date": "2026-12-30T17:00:00",
+   "type": "sondage",
+   "title": "Dernier animal acheté : quel papier *manquait* ?",
+   "options": ["L'attestation de cession", "Le document d'information", "Les deux manquaient", "Aucun, j'avais les deux"]
+  },
+  {
+   "date": "2027-01-03T18:00:00",
+   "type": "sondage",
+   "kicker": "BONNE ANNÉE 2027",
+   "title": "En 2027, chez vous, *quel projet* ?",
+   "options": ["Améliorer mon installation", "Un nouvel aquarium", "Un nouveau terrarium"]
+  }
+ ]
+}
