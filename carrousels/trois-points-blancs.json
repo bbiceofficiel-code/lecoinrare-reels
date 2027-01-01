@@ -1,0 +1,86 @@
+{
+ "sources": [
+  "Ichthyophthirius : 0,5 à 1 mm, peau, nageoires, yeux, branchies ; aucun point visible si seules les branchies sont touchées ; cycle et répétition des traitements ; velours doré à brun, Piscinoodinium ; biopsie au microscope : Merck Veterinary Manual, https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish/parasitic-diseases-of-fish",
+  "Velours : poussière plus fine que l'ich, lampe de côté dans une pièce sombre, chloroplastes, baisser la lumière ne soigne pas : https://www.aquaristatlas.com/health/velvet/ ; couleur et diagnostic : https://zebrafish.org/wiki/health/disease_manual/protozoan_diseases",
+  "Tubercules du poisson rouge : kératine, mâle, opercules et rayons avant des pectorales, motif régulier : https://solidgoldfish.com/?p=22 ; https://en.wikipedia.org/wiki/Nuptial_tubercles",
+  "Traitement jusqu'à plusieurs jours après le dernier point : savoir/mythes-aqua.md (UF/IFAS FA006)",
+  "Photo de couverture : Djpalme, domaine public, vrai cas d'ichthyophthiriose, https://commons.wikimedia.org/wiki/File:Ichthyophthiriasis.jpg",
+  "Cuivre et invertébrés, toxicité à faible alcalinité : UF/IFAS FA165 et FA008, https://ask.ifas.ufl.edu/publication/FA165",
+  "Relu par critique-passionne le 01/01/2027 (7/10) : couverture éclaircie, traitement plus long en eau fraîche, KH et cuivre, microscope dans la fiche"
+ ],
+ "caption": "Des points sur votre poisson ? Regardez bien avant de traiter 🔎\n\n1. Les points blancs (Ichthyophthirius) : des grains de sel de 0,5 à 1 mm, semés au hasard sur le corps et les nageoires. C'est le cas du poisson en couverture.\n2. Le velours (Piscinoodinium) : une poussière dorée à rouille, bien plus fine. Éclairez le poisson de côté, dans une pièce sombre.\n3. Les tubercules nuptiaux : chez le poisson rouge mâle, de petits boutons durs, surtout sur les opercules et le bord avant des pectorales. Ce n'est pas une maladie.\n\nAttention : un poisson qui respire vite sans aucun point peut avoir des parasites dans les branchies.\n\nD'autres maladies, comme la lymphocystose, donnent aussi des taches ou des amas blancs : seul un prélèvement au microscope confirme. Un vétérinaire qui suit les poissons peut le faire. Et lisez bien la notice : le cuivre tue les crevettes et les escargots, et devient plus dangereux pour les poissons quand le KH est bas.\n\nCe guide parle d'eau douce : en eau de mer, ce sont d'autres parasites.\n\nVous avez déjà eu : A, les points blancs. B, le velours. C, une fausse alerte. Votre lettre en commentaire 👇\n\nLa fiche à garder est sur l'avant-dernière image 📌\n\n#aquariophilie #aquarium #poissonrouge #poissons #lecoinrare",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "AVANT DE TRAITER",
+   "title": "Des points sur votre poisson : *maladie ou parade* ?",
+   "subtitle": "3 cas, un seul sans danger.",
+   "media": "media/ich-cover.jpg",
+   "photo_force": 0.9,
+   "photo_fondu": 0.72
+  },
+  {
+   "type": "point",
+   "n": 1,
+   "tag": "CAS 1 : LES POINTS BLANCS",
+   "title": "Des *grains de sel*",
+   "text": "_Ichthyophthirius multifiliis_ : des points blancs nets, de 0,5 à 1 mm, semés au hasard sur le corps, les nageoires et même les yeux.",
+   "warn": true
+  },
+  {
+   "type": "point",
+   "n": 2,
+   "tag": "CAS 2 : LE VELOURS",
+   "title": "Une *poussière dorée*",
+   "text": "_Piscinoodinium_ : un voile doré à rouille, bien plus fin que du sel. Éteignez la pièce et éclairez le poisson de côté avec une lampe : le voile ressort.",
+   "warn": true
+  },
+  {
+   "type": "point",
+   "n": 3,
+   "tag": "CAS 3 : LA PARADE",
+   "title": "Des *boutons* de mâle",
+   "text": "Chez le poisson rouge : des boutons durs de kératine, surtout sur les opercules et le bord avant des pectorales. Ce sont des tubercules nuptiaux. Rien à soigner."
+  },
+  {
+   "type": "point",
+   "n": 4,
+   "tag": "LE PIÈGE",
+   "title": "Malade *sans un point*",
+   "text": "Points blancs et velours peuvent ne toucher que les branchies. Poisson qui respire vite ou reste en surface, sans aucun point : testez l'eau, puis pensez aux parasites.",
+   "warn": true
+  },
+  {
+   "type": "point",
+   "n": 5,
+   "tag": "POINTS BLANCS, ENSUITE",
+   "title": "Plus de points ? *Pas fini*",
+   "text": "Le parasite quitte le poisson et se multiplie dans le bac. Les traitements visent son stade nageur : continuez après le dernier point, plus longtemps en eau fraîche."
+  },
+  {
+   "type": "point",
+   "n": 6,
+   "tag": "LE VELOURS, ENSUITE",
+   "title": "Un parasite qui *aime la lumière*",
+   "text": "Il porte des chloroplastes, comme une plante. Baisser l'éclairage peut le freiner, mais ne le soigne pas : il faut traiter tout le bac, et vite."
+  },
+  {
+   "type": "checklist",
+   "kicker": "À GARDER",
+   "title": "Avant de traiter, *je regarde*",
+   "items": [
+    "Grains de sel semés au hasard : parasite",
+    "Voile doré sous la lampe : velours probable",
+    "Boutons sur les opercules, poisson en forme : tubercules",
+    "Crevettes, escargots ou eau très douce : pas de cuivre",
+    "Un doute : prélèvement au microscope"
+   ]
+  },
+  {
+   "type": "end",
+   "title": "Déjà *vécu* ?",
+   "text": "A : les points blancs. B : le velours. C : une fausse alerte. Votre lettre en commentaire.",
+   "cta": "Suivez @lecoinrare"
+  }
+ ]
+}

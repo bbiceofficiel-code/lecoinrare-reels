@@ -7,6 +7,7 @@ Types de slides : cover, point, checklist, end. Dans les textes, les mots entre 
 italique Merriweather vert (noms scientifiques : _Eublepharis macularius_).
 Une slide peut avoir une photo de fond : "media" (chemin relatif au JSON) ou "media_query"
 (recherche en anglais dans Pexels, Pixabay puis Wikimedia Commons, voir medias.py ; "media_index", "media_source").
+"photo_force" (0.36 par défaut, plus = photo plus visible) et "photo_fondu" (0.45 : hauteur où la photo commence à s'effacer).
 """
 import json, os, re, sys
 
@@ -23,7 +24,7 @@ M = 84  # marge latérale
 PAD = 44  # marge intérieure des cartes
 
 
-def backdrop(seed, photo=None):
+def backdrop(seed, photo=None, force=0.36, fondu=0.45):
     """Fond du site (#0B1410) avec ses halos d'ambiance et un grain léger ; une photo éventuelle passe dessous,
     assombrie, et se fond dans le fond vers le bas (« from-surface to-transparent »)."""
     rng = np.random.default_rng(seed)
@@ -34,7 +35,7 @@ def backdrop(seed, photo=None):
         img = img.resize((int(img.width * s) + 1, int(img.height * s) + 1), Image.LANCZOS)
         x0, y0 = (img.width - W) // 2, (img.height - H) // 2
         y = np.linspace(0, 1, H, dtype=np.float32)[:, None, None]
-        part = 0.36 * (1 - np.clip((y - 0.45) / 0.5, 0, 1) ** 1.3)  # visible en haut, fondue en bas ; le texte reste lisible
+        part = force * (1 - np.clip((y - fondu) / (0.95 - fondu), 0, 1) ** 1.3)  # visible en haut, fondue en bas ; le texte reste lisible
         base = np.asarray(img.crop((x0, y0, x0 + W, y0 + H)), np.float32) * part + base * (1 - part)
     base += rng.normal(0, 2.5, (H, W, 1)).astype(np.float32)
     return Image.fromarray(np.clip(base, 0, 255).astype(np.uint8), "RGB")
@@ -218,7 +219,7 @@ def main(spec_path, out_dir):
                 credits.append(credit)
             else:
                 print(f"Slide {i} : aucune photo trouvée pour « {s['media_query']} », fond de marque seul.")
-        img = SLIDES[s["type"]](backdrop(i * 7, photo), s)
+        img = SLIDES[s["type"]](backdrop(i * 7, photo, s.get("photo_force", 0.36), s.get("photo_fondu", 0.45)), s)
         footer(img, i, len(slides))
         img.save(os.path.join(out_dir, f"{i:02d}.jpg"), quality=92, subsampling=0)
     print(f"Carrousel prêt : {len(slides)} slides dans {out_dir}")

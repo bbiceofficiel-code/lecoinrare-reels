@@ -1,0 +1,82 @@
+{
+ "sources": [
+  "Arrêté du 8 octobre 2018 modifié le 5/09/2025, art. 3 (marquage dans le mois suivant la naissance, annexes A à D), art. 4 (impossibilité attestée par un vétérinaire, photos datées avec échelle), art. 6, 7 et 10, annexe 1 (3.1.1.1.1 ophidiens : dernier tiers, côté gauche ; 3.2 : photos au stade juvénile puis adulte) : https://aida.ineris.fr/node/28660",
+  "I-FAP fermé entre janvier 2025 et octobre 2026, portail ifap.ecologie.gouv.fr (page mise à jour le 13/10/2026, lue le 01/01/2027) : https://www.ecologie.gouv.fr/politiques-publiques/identification-animaux-despeces-non-domestiques-fichier-i-fap-0",
+  "Pythonidae spp. en annexe B : https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:32019R2117",
+  "Photo de couverture : Oliversamson1, CC0, python royal dans son habitat, https://commons.wikimedia.org/wiki/File:Ball_Python_(Python_regius)_in_natural_habitat.jpg",
+  "Relu par critique-passionne le 01/01/2027 (7/10) : fermeture et réouverture de l'I-FAP, photos à refaire à l'âge adulte, question finale qui ne fait plus avouer une infraction"
+ ],
+ "caption": "Votre python royal est-il pucé ? 🐍\n\nBeaucoup pensent que la puce ne concerne que les tortues. Le python royal est en annexe B : il doit être marqué lui aussi.\n\n1. Le délai : un mois après la naissance, sous la responsabilité du propriétaire.\n2. Puce impossible ? Un vétérinaire doit l'attester. Le serpent est alors identifié par des photos datées, avec une échelle : tête de dessus et de profil, dos, ventre. Elles sont à refaire à l'âge adulte.\n3. L'endroit : dans le dernier tiers du corps, côté gauche.\n4. Le papier : la déclaration de marquage, remplie par le vétérinaire. À la vente ou au don, l'original vous revient.\n5. Le fichier national (I-FAP) : il a été fermé de janvier 2025 à octobre 2026. Votre serpent a été pucé ou acheté pendant cette période ? Vérifiez qu'il est bien inscrit à votre nom, sur ifap.ecologie.gouv.fr. À chaque cession, le vendeur envoie l'attestation sous 8 jours.\n\nIl est déjà chez vous, sans puce ? Demandez d'abord au vendeur s'il a une déclaration de marquage ou une attestation de vétérinaire, puis prenez rendez-vous chez un vétérinaire NAC. Pour votre situation précise, demandez à votre DDPP. Règles françaises (arrêté du 8 octobre 2018 modifié).\n\nLe vôtre a été pucé à quel âge ? A, bébé. B, plus grand. C, identifié par photos. Votre lettre en commentaire 👇\n\nLa liste à garder est sur l'avant-dernière image 📌\n\n#pythonroyal #terrariophilie #reptiles #serpent #lecoinrare",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "ACHETER EN CONFIANCE",
+   "title": "Votre python royal est-il *pucé* ?",
+   "subtitle": "Le fichier national a rouvert : y est-il ?",
+   "media": "media/python-puce-cover.jpg",
+   "photo_force": 0.6,
+   "photo_fondu": 0.6
+  },
+  {
+   "type": "point",
+   "n": 1,
+   "tag": "1. LA RÈGLE",
+   "title": "Annexe B, donc *marqué*",
+   "text": "_Python regius_ est inscrit à l'annexe B : son marquage individuel est obligatoire, dans le mois qui suit la naissance. C'est le propriétaire qui en est responsable."
+  },
+  {
+   "type": "point",
+   "n": 2,
+   "tag": "2. L'EXCEPTION",
+   "title": "Puce impossible ? *Des photos*",
+   "text": "Un vétérinaire doit l'attester. Des photos datées, avec une échelle, la remplacent : tête (dessus et profil), dos et ventre. À refaire à l'âge adulte."
+  },
+  {
+   "type": "point",
+   "n": 3,
+   "tag": "3. L'ENDROIT",
+   "title": "Où passer *le lecteur*",
+   "text": "Dans le dernier tiers du corps, côté gauche. Demandez au vendeur de lire la puce devant vous, et comparez le numéro avec celui des papiers."
+  },
+  {
+   "type": "point",
+   "n": 4,
+   "tag": "4. LE PAPIER",
+   "title": "*L'original* vous revient",
+   "text": "Le vétérinaire remplit une déclaration de marquage. À la vente comme au don, le cédant vous remet l'original et garde une copie. Conservez-le sans limite de durée."
+  },
+  {
+   "type": "point",
+   "n": 5,
+   "tag": "5. LE FICHIER",
+   "title": "L'I-FAP *a rouvert*",
+   "text": "Le fichier national a été fermé de janvier 2025 à octobre 2026. Vérifiez que votre serpent y figure. Le cédant y envoie l'attestation de cession sous 8 jours."
+  },
+  {
+   "type": "point",
+   "n": 6,
+   "tag": "6. PAS DE PUCE ?",
+   "title": "Avant d'acheter, *on demande*",
+   "text": "Ni puce, ni attestation vétérinaire avec photos : n'achetez pas tout de suite. Il est déjà chez vous ? Contactez le vendeur, puis un vétérinaire NAC. DDPP pour votre cas précis.",
+   "warn": true
+  },
+  {
+   "type": "checklist",
+   "kicker": "À GARDER",
+   "title": "Le jour de l'achat, *je vérifie*",
+   "items": [
+    "Puce lue devant moi, ou attestation véto et photos",
+    "Numéro ou photos : tout correspond aux papiers",
+    "J'ai l'original de la déclaration de marquage",
+    "L'attestation de cession est signée par les deux",
+    "Le vendeur l'envoie à l'I-FAP sous 8 jours"
+   ]
+  },
+  {
+   "type": "end",
+   "title": "Pucé *à quel âge* ?",
+   "text": "A : bébé. B : plus grand. C : identifié par photos. Votre lettre en commentaire, avec son poids ce jour-là si vous l'avez noté.",
+   "cta": "Suivez @lecoinrare"
+  }
+ ]
+}
